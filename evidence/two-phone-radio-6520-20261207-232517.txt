@@ -1,0 +1,394 @@
+--------- beginning of radio
+12-07 23:25:11.994 D/SatelliteController( 1108): iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-07 23:25:21.994 D/AT      (  681): AT< +CSQ: 99,99,-1,-1,-1,-1,-1,99,78,2147483647,2147483647,2147483647,2147483647,2147483647,99,99,2147483647,2147483647,2147483647,2147483647,2147483647,2147483647
+12-07 23:25:21.994 D/SatelliteController( 1108): iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-07 23:25:31.994 D/AT      (  681): AT< +CSQ: 99,99,-1,-1,-1,-1,-1,99,83,2147483647,2147483647,2147483647,2147483647,2147483647,99,99,2147483647,2147483647,2147483647,2147483647,2147483647,2147483647
+12-07 23:25:31.994 D/SatelliteController( 1108): iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-07 23:25:41.994 D/AT      (  681): AT< +CSQ: 99,99,-1,-1,-1,-1,-1,99,88,2147483647,2147483647,2147483647,2147483647,2147483647,99,99,2147483647,2147483647,2147483647,2147483647,2147483647,2147483647
+12-07 23:25:41.994 D/SatelliteController( 1108): iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-07 23:25:50.636 D/EmergencyNumberTracker( 1108): [0]country:us
+12-07 23:25:50.636 D/EmergencyNumberTracker( 1108): [0]System property doesn't provide any emergency numbers. Use embedded logic for determining ones.
+12-07 23:25:50.636 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.636 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.636 D/EmergencyNumberTracker( 1108): [0]Search results - inRilEccList:false inEmergencyNumberDb:false inEmergencyNumberTestList: false
+12-07 23:25:50.637 D/EmergencyNumberTracker( 1108): [0]country:us
+12-07 23:25:50.637 D/EmergencyNumberTracker( 1108): [0]System property doesn't provide any emergency numbers. Use embedded logic for determining ones.
+12-07 23:25:50.637 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.637 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.637 D/EmergencyNumberTracker( 1108): [0]Search results - inRilEccList:false inEmergencyNumberDb:false inEmergencyNumberTestList: false
+12-07 23:25:50.637 D/EmergencyNumberTracker( 1108): [0]country:us
+12-07 23:25:50.637 D/EmergencyNumberTracker( 1108): [0]System property doesn't provide any emergency numbers. Use embedded logic for determining ones.
+12-07 23:25:50.637 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.637 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.638 D/EmergencyNumberTracker( 1108): [0]Search results - inRilEccList:false inEmergencyNumberDb:false inEmergencyNumberTestList: false
+12-07 23:25:50.638 D/EmergencyNumberTracker( 1108): [0]country:us
+12-07 23:25:50.638 D/EmergencyNumberTracker( 1108): [0]System property doesn't provide any emergency numbers. Use embedded logic for determining ones.
+12-07 23:25:50.638 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.638 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.638 D/EmergencyNumberTracker( 1108): [0]Search results - inRilEccList:false inEmergencyNumberDb:false inEmergencyNumberTestList: false
+12-07 23:25:50.638 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.638 E/EmergencyNumberTracker( 1108): [0]getEmergencyNumberListFromEccListDatabaseAndTest: radio indication is unavailable in 1.4 HAL.
+12-07 23:25:50.638 E/EmergencyNumber( 1108): Found unexpected duplicate numbers [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=] vs [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=]
+12-07 23:25:50.638 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.638 E/EmergencyNumberTracker( 1108): [0]getEmergencyNumberListFromEccListDatabaseAndTest: radio indication is unavailable in 1.4 HAL.
+12-07 23:25:50.639 E/EmergencyNumber( 1108): Found unexpected duplicate numbers [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=] vs [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=]
+12-07 23:25:50.640 D/EmergencyNumberTracker( 1108): [0]country:us
+12-07 23:25:50.640 D/EmergencyNumberTracker( 1108): [0]System property doesn't provide any emergency numbers. Use embedded logic for determining ones.
+12-07 23:25:50.640 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.640 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.640 D/EmergencyNumberTracker( 1108): [0]Search results - inRilEccList:false inEmergencyNumberDb:false inEmergencyNumberTestList: false
+12-07 23:25:50.640 D/GsmCdmaPhone( 1108): [0] getVoiceMailNumber: from IccRecords number=**********21
+12-07 23:25:50.645 D/GsmCdmaPhone( 1108): [0] getVoiceMailNumber: from IccRecords number=**********21
+12-07 23:25:50.694 V/PhoneNumberUtils(  768): formatNumber: defaultCountryIso: US
+12-07 23:25:50.704 D/EmergencyNumberTracker( 1108): [0]country:us
+12-07 23:25:50.704 D/EmergencyNumberTracker( 1108): [0]System property doesn't provide any emergency numbers. Use embedded logic for determining ones.
+12-07 23:25:50.705 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.705 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.705 D/EmergencyNumberTracker( 1108): [0]Search results - inRilEccList:false inEmergencyNumberDb:false inEmergencyNumberTestList: false
+12-07 23:25:50.713 D/EmergencyNumberTracker( 1108): [0]country:us
+12-07 23:25:50.713 D/EmergencyNumberTracker( 1108): [0]System property doesn't provide any emergency numbers. Use embedded logic for determining ones.
+12-07 23:25:50.713 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.713 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.713 D/EmergencyNumberTracker( 1108): [0]Search results - inRilEccList:false inEmergencyNumberDb:false inEmergencyNumberTestList: false
+12-07 23:25:50.713 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.714 E/EmergencyNumberTracker( 1108): [0]getEmergencyNumberListFromEccListDatabaseAndTest: radio indication is unavailable in 1.4 HAL.
+12-07 23:25:50.714 E/EmergencyNumber( 1108): Found unexpected duplicate numbers [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=] vs [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=]
+12-07 23:25:50.714 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.714 E/EmergencyNumberTracker( 1108): [0]getEmergencyNumberListFromEccListDatabaseAndTest: radio indication is unavailable in 1.4 HAL.
+12-07 23:25:50.714 E/EmergencyNumber( 1108): Found unexpected duplicate numbers [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=] vs [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=]
+12-07 23:25:50.714 D/Phone-0 ( 1108): isWifiCallingEnabled =false
+12-07 23:25:50.715 D/PhoneCfgMgr( 1108): getStaticPhoneCapability: isDefault=false, caps=mMaxActiveVoiceSubscriptions=1 mMaxActiveDataSubscriptions=1 mNetworkValidationBeforeSwitchSupported=false mDeviceNrCapability []
+12-07 23:25:50.715 D/EmergencyNumberTracker( 1108): [0]country:us
+12-07 23:25:50.715 D/EmergencyNumberTracker( 1108): [0]System property doesn't provide any emergency numbers. Use embedded logic for determining ones.
+12-07 23:25:50.715 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.715 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.715 D/EmergencyNumberTracker( 1108): [0]Search results - inRilEccList:false inEmergencyNumberDb:false inEmergencyNumberTestList: false
+12-07 23:25:50.715 D/EmergencyNumberTracker( 1108): [0]country:us
+12-07 23:25:50.715 D/EmergencyNumberTracker( 1108): [0]System property doesn't provide any emergency numbers. Use embedded logic for determining ones.
+12-07 23:25:50.715 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.715 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.715 D/EmergencyNumberTracker( 1108): [0]Search results - inRilEccList:false inEmergencyNumberDb:false inEmergencyNumberTestList: false
+12-07 23:25:50.715 I/GsmCdmaPhone( 1108): [0] dial; isEmergency=false (based on all phones)
+12-07 23:25:50.759 D/EmergencyNumberTracker( 1108): [0]country:us
+12-07 23:25:50.759 D/EmergencyNumberTracker( 1108): [0]System property doesn't provide any emergency numbers. Use embedded logic for determining ones.
+12-07 23:25:50.759 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.759 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.759 D/EmergencyNumberTracker( 1108): [0]Search results - inRilEccList:false inEmergencyNumberDb:false inEmergencyNumberTestList: false
+12-07 23:25:50.761 D/GsmCdmaPhone( 1108): [0] getVoiceMailNumber: from IccRecords number=**********21
+12-07 23:25:50.766 D/ImsManagerIM [0]( 1108): ImsService not up yet - timeout waiting for connection.
+12-07 23:25:50.766 D/ImsManagerIM [0]( 1108): getLocalImsConfigKeInt() for key:68, result: 0
+12-07 23:25:50.766 I/GsmCdmaPhone( 1108): [0] useImsForCall=false, useOnlyDialedSimEccList=false, isEmergency=false, useImsForEmergency=false, useImsForUt=false, isUt=false, isSuppServiceCode=false, isPotentialUssdCode=false, isWpsCall=false, allowWpsOverIms=true, imsPhone=Handler (com.android.internal.telephony.imsphone.ImsPhone) {ddff33c}, imsPhone.isVoiceOverCellularImsEnabled()=false, imsPhone.isVowifiEnabled()=false, imsPhone.isVideoEnabled()=false, imsPhone.getServiceState().getState()=1
+12-07 23:25:50.770 V/PhoneNumberUtils( 1707): formatNumber: defaultCountryIso: US
+12-07 23:25:50.772 D/EmergencyNumberTracker( 1108): [0]country:us
+12-07 23:25:50.772 D/EmergencyNumberTracker( 1108): [0]System property doesn't provide any emergency numbers. Use embedded logic for determining ones.
+12-07 23:25:50.772 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.772 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.772 D/EmergencyNumberTracker( 1108): [0]Search results - inRilEccList:false inEmergencyNumberDb:false inEmergencyNumberTestList: false
+12-07 23:25:50.772 V/PhoneNumberUtils( 1707): formatNumber: defaultCountryIso: US
+12-07 23:25:50.773 V/PhoneNumberUtils( 1707): formatNumber: defaultCountryIso: US
+12-07 23:25:50.818 D/ImsManagerIM [0]( 1108): ImsService not up yet - timeout waiting for connection.
+12-07 23:25:50.818 D/GsmCdmaPhone( 1108): [0] Trying (non-IMS) CS call
+12-07 23:25:50.818 D/EmergencyNumberTracker( 1108): [0]country:us
+12-07 23:25:50.818 D/EmergencyNumberTracker( 1108): [0]System property doesn't provide any emergency numbers. Use embedded logic for determining ones.
+12-07 23:25:50.818 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.818 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.818 D/EmergencyNumberTracker( 1108): [0]Search results - inRilEccList:false inEmergencyNumberDb:false inEmergencyNumberTestList: false
+12-07 23:25:50.819 D/GsmMmiCode( 1108): isTwoDigitShortCode
+12-07 23:25:50.819 D/EmergencyNumberTracker( 1108): [0]country:us
+12-07 23:25:50.819 D/EmergencyNumberTracker( 1108): [0]System property doesn't provide any emergency numbers. Use embedded logic for determining ones.
+12-07 23:25:50.819 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.819 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.819 D/EmergencyNumberTracker( 1108): [0]Search results - inRilEccList:false inEmergencyNumberDb:false inEmergencyNumberTestList: false
+12-07 23:25:50.819 D/GsmCdmaPhone( 1108): [0] dialInternal: dialing w/ mmi 'null'...
+12-07 23:25:50.819 D/GsmCdmaCallTracker( 1108): [0] update phone state, old=IDLE new=IDLE
+12-07 23:25:50.821 D/GsmCdmaCallTracker( 1108): [0] shouldPerformInternationalNumberRemapping: did not set the KEY_INTERNATIONAL_ROAMING_DIAL_STRING_REPLACE_STRING_ARRAY
+12-07 23:25:50.821 D/GsmCdmaCallTracker( 1108): [0] convertNumberIfNecessary convertMaps is null
+12-07 23:25:50.821 D/GsmCdmaConnection( 1108): [GsmCdmaConn] acquireWakeLock
+12-07 23:25:50.822 D/GsmCdmaPhone( 1108): [0] getCsCallRadioTech, current vrs=0, vrat=14
+12-07 23:25:50.822 D/GsmCdmaPhone( 1108): [0] getCsCallRadioTech, result calcVrat=0
+12-07 23:25:50.822 D/GsmCdmaCallTracker( 1108): dialGsm - emergency dialer: false
+12-07 23:25:50.822 W/ServiceStateStats( 1108): getBand: band invalid for rat=13 ch=2147483647
+12-07 23:25:50.826 D/RILJ    ( 1108): [0179]> SET_MUTE enableMute = false [PHONE0]
+12-07 23:25:50.826 V/PhoneNumberUtils( 1707): formatNumber: defaultCountryIso: US
+12-07 23:25:50.826 D/RIL     (  681): onRequest: SET_MUTE, sState: 10
+12-07 23:25:50.826 D/AT      (  681): AT> AT+CMUT=0
+12-07 23:25:50.827 D/AT      (  681): AT< OK
+12-07 23:25:50.827 D/RILJ    ( 1108): [0179]< SET_MUTE error 2 [PHONE0]
+12-07 23:25:50.827 D/RilRequest( 1108): [0179]< SET_MUTE error: com.android.internal.telephony.CommandException: GENERIC_FAILURE ret= result=null
+12-07 23:25:50.827 D/RILJ    ( 1108): [0180]> DIAL [PHONE0]
+12-07 23:25:50.827 D/RIL     (  681): onRequest: DIAL, sState: 10
+12-07 23:25:50.827 D/AT      (  681): AT> ATD6521;
+12-07 23:25:50.827 D/GsmCdmaCallTracker( 1108): [0] update phone state, old=IDLE new=OFFHOOK
+12-07 23:25:50.827 D/AT      (  681): AT< OK
+12-07 23:25:50.827 D/RILJ    ( 1108): [0180]< DIAL  [PHONE0]
+12-07 23:25:50.830 D/EmergencyNumberTracker( 1108): [0]country:us
+12-07 23:25:50.830 D/EmergencyNumberTracker( 1108): [0]System property doesn't provide any emergency numbers. Use embedded logic for determining ones.
+12-07 23:25:50.830 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.830 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.830 D/EmergencyNumberTracker( 1108): [0]Search results - inRilEccList:false inEmergencyNumberDb:false inEmergencyNumberTestList: false
+12-07 23:25:50.830 D/EmergencyNumberTracker( 1108): [0]country:us
+12-07 23:25:50.830 D/EmergencyNumberTracker( 1108): [0]System property doesn't provide any emergency numbers. Use embedded logic for determining ones.
+12-07 23:25:50.830 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.830 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.830 D/EmergencyNumberTracker( 1108): [0]Search results - inRilEccList:false inEmergencyNumberDb:false inEmergencyNumberTestList: false
+12-07 23:25:50.838 D/EmergencyNumberTracker( 1108): [0]country:us
+12-07 23:25:50.838 D/EmergencyNumberTracker( 1108): [0]System property doesn't provide any emergency numbers. Use embedded logic for determining ones.
+12-07 23:25:50.839 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.839 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.839 D/EmergencyNumberTracker( 1108): [0]Search results - inRilEccList:false inEmergencyNumberDb:false inEmergencyNumberTestList: false
+12-07 23:25:50.842 D/RILJ    ( 1108): [0181]> IS_VONR_ENABLED [PHONE0]
+12-07 23:25:50.843 D/RILJ    ( 1108): [0181]< IS_VONR_ENABLED error 6 [PHONE0]
+12-07 23:25:50.843 D/RilRequest( 1108): [0181]< IS_VONR_ENABLED error: com.android.internal.telephony.CommandException: REQUEST_NOT_SUPPORTED ret=false result={ when=-56s944ms what=116 obj=com.android.phone.PhoneInterfaceManager$MainThreadRequest@2c06839 target=com.android.phone.PhoneInterfaceManager$MainThreadHandler }
+12-07 23:25:50.843 D/DSMGR-0 ( 1108): mIsDataEnabled=true, prevDataEnabled=true
+12-07 23:25:50.844 D/DN-100-C( 1108): ConnectedState: updateNetworkCapabilities: Capabilities not changed.
+12-07 23:25:50.846 D/RILJ    ( 1108): [0182]> GET_CURRENT_CALLS [PHONE0]
+12-07 23:25:50.846 D/RIL     (  681): onRequest: GET_CURRENT_CALLS, sState: 10
+12-07 23:25:50.846 D/AT      (  681): AT> AT+CLCC
+12-07 23:25:50.847 D/EmergencyNumberTracker( 1108): [0]country:us
+12-07 23:25:50.847 D/EmergencyNumberTracker( 1108): [0]System property doesn't provide any emergency numbers. Use embedded logic for determining ones.
+12-07 23:25:50.847 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.847 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.847 D/EmergencyNumberTracker( 1108): [0]Search results - inRilEccList:false inEmergencyNumberDb:false inEmergencyNumberTestList: false
+12-07 23:25:50.953 D/EmergencyNumberTracker( 1108): [0]country:us
+12-07 23:25:50.953 D/EmergencyNumberTracker( 1108): [0]System property doesn't provide any emergency numbers. Use embedded logic for determining ones.
+12-07 23:25:50.953 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.953 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:50.953 D/EmergencyNumberTracker( 1108): [0]Search results - inRilEccList:false inEmergencyNumberDb:false inEmergencyNumberTestList: false
+12-07 23:25:50.987 V/PhoneNumberUtils( 1707): formatNumber: defaultCountryIso: US
+12-07 23:25:50.990 V/PhoneNumberUtils( 1707): formatNumber: defaultCountryIso: US
+12-07 23:25:50.991 V/PhoneNumberUtils( 1707): formatNumber: defaultCountryIso: US
+12-07 23:25:50.993 V/PhoneNumberUtils( 1707): formatNumber: defaultCountryIso: US
+12-07 23:25:50.996 V/PhoneNumberUtils( 1707): formatNumber: defaultCountryIso: US
+12-07 23:25:50.999 V/PhoneNumberUtils( 1707): formatNumber: defaultCountryIso: US
+12-07 23:25:51.000 V/PhoneNumberUtils( 1707): formatNumber: defaultCountryIso: US
+12-07 23:25:51.004 V/PhoneNumberUtils( 1707): formatNumber: defaultCountryIso: US
+12-07 23:25:51.008 V/PhoneNumberUtils( 1707): formatNumber: defaultCountryIso: US
+12-07 23:25:51.009 V/PhoneNumberUtils( 1707): formatNumber: defaultCountryIso: US
+12-07 23:25:51.994 D/AT      (  681): AT< +CSQ: 99,99,-1,-1,-1,-1,-1,99,92,2147483647,2147483647,2147483647,2147483647,2147483647,99,99,2147483647,2147483647,2147483647,2147483647,2147483647,2147483647
+12-07 23:25:51.994 D/SatelliteController( 1108): iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-07 23:25:52.827 D/AT      (  681): AT< +CLCC: 1,0,2,1,0,6521,129
+12-07 23:25:52.828 D/AT      (  681): AT< OK
+12-07 23:25:52.828 D/RILJ    ( 1108): InCall VoicePrivacy is disabled [PHONE0]
+12-07 23:25:52.828 D/RILJ    ( 1108): [0182]< GET_CURRENT_CALLS {[id=1,DIALING,toa=129,norm,mo,0,nonvoc,noevp,,cli=1,,1,audioQuality=0] } [PHONE0]
+12-07 23:25:52.828 D/GsmCdmaConnection( 1108): [GsmCdmaConn] parent= DIALING, newParent= DIALING
+12-07 23:25:52.828 D/GsmCdmaConnection( 1108): [GsmCdmaConn] update: audioQuality # changed!:  standard
+12-07 23:25:52.829 I/GsmCdmaConnection( 1108): update: forwardedNumber=null
+12-07 23:25:52.829 D/GsmCdmaConnection( 1108): [GsmCdmaConn] --dssds----null
+12-07 23:25:52.829 D/GsmCdmaConnection( 1108): [GsmCdmaConn] update: parent=DIALING, hasNewParent=false, wasConnectingInOrOut=true, wasHolding=false, isConnectingInOrOut=true, changed=true
+12-07 23:25:52.829 D/GsmCdmaCallTracker( 1108): [0] update phone state, old=OFFHOOK new=OFFHOOK
+12-07 23:25:52.830 D/EmergencyNumberTracker( 1108): [0]country:us
+12-07 23:25:52.830 D/EmergencyNumberTracker( 1108): [0]System property doesn't provide any emergency numbers. Use embedded logic for determining ones.
+12-07 23:25:52.830 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:52.830 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:52.830 D/EmergencyNumberTracker( 1108): [0]Search results - inRilEccList:false inEmergencyNumberDb:false inEmergencyNumberTestList: false
+12-07 23:25:53.329 D/RILJ    ( 1108): Unsol response received; Sending ack to ril.cpp [PHONE0]
+12-07 23:25:53.330 D/RILJ    ( 1108): [UNSL]< UNSOL_RESPONSE_CALL_STATE_CHANGED [PHONE0]
+12-07 23:25:53.331 D/RILJ    ( 1108): [0184]> GET_CURRENT_CALLS [PHONE0]
+12-07 23:25:53.332 D/RIL     (  681): onRequest: GET_CURRENT_CALLS, sState: 10
+12-07 23:25:53.332 D/AT      (  681): AT> AT+CLCC
+12-07 23:25:53.333 D/AT      (  681): AT< +CLCC: 1,0,2,1,0,6521,129
+12-07 23:25:53.333 D/AT      (  681): AT< OK
+12-07 23:25:53.336 D/RILJ    ( 1108): InCall VoicePrivacy is disabled [PHONE0]
+12-07 23:25:53.336 D/RILJ    ( 1108): [0184]< GET_CURRENT_CALLS {[id=1,DIALING,toa=129,norm,mo,0,nonvoc,noevp,,cli=1,,1,audioQuality=0] } [PHONE0]
+12-07 23:25:53.336 D/GsmCdmaConnection( 1108): [GsmCdmaConn] parent= DIALING, newParent= DIALING
+12-07 23:25:53.336 I/GsmCdmaConnection( 1108): update: forwardedNumber=null
+12-07 23:25:53.336 D/GsmCdmaConnection( 1108): [GsmCdmaConn] --dssds----null
+12-07 23:25:53.336 D/GsmCdmaConnection( 1108): [GsmCdmaConn] update: parent=DIALING, hasNewParent=false, wasConnectingInOrOut=true, wasHolding=false, isConnectingInOrOut=true, changed=false
+12-07 23:25:53.336 D/GsmCdmaCallTracker( 1108): [0] update phone state, old=OFFHOOK new=OFFHOOK
+12-07 23:25:53.834 D/RILJ    ( 1108): Unsol response received; Sending ack to ril.cpp [PHONE0]
+12-07 23:25:53.834 D/RILJ    ( 1108): [UNSL]< UNSOL_RESPONSE_CALL_STATE_CHANGED [PHONE0]
+12-07 23:25:53.835 D/RILJ    ( 1108): [0186]> GET_CURRENT_CALLS [PHONE0]
+12-07 23:25:53.835 D/RIL     (  681): onRequest: GET_CURRENT_CALLS, sState: 10
+12-07 23:25:53.835 D/AT      (  681): AT> AT+CLCC
+12-07 23:25:53.835 D/AT      (  681): AT< +CLCC: 1,0,2,1,0,6521,129
+12-07 23:25:53.835 D/AT      (  681): AT< OK
+12-07 23:25:53.836 D/RILJ    ( 1108): InCall VoicePrivacy is disabled [PHONE0]
+12-07 23:25:53.836 D/RILJ    ( 1108): [0186]< GET_CURRENT_CALLS {[id=1,DIALING,toa=129,norm,mo,0,nonvoc,noevp,,cli=1,,1,audioQuality=0] } [PHONE0]
+12-07 23:25:53.836 D/GsmCdmaConnection( 1108): [GsmCdmaConn] parent= DIALING, newParent= DIALING
+12-07 23:25:53.836 I/GsmCdmaConnection( 1108): update: forwardedNumber=null
+12-07 23:25:53.836 D/GsmCdmaConnection( 1108): [GsmCdmaConn] --dssds----null
+12-07 23:25:53.836 D/GsmCdmaConnection( 1108): [GsmCdmaConn] update: parent=DIALING, hasNewParent=false, wasConnectingInOrOut=true, wasHolding=false, isConnectingInOrOut=true, changed=false
+12-07 23:25:53.837 D/GsmCdmaCallTracker( 1108): [0] update phone state, old=OFFHOOK new=OFFHOOK
+12-07 23:25:54.337 D/RILJ    ( 1108): Unsol response received; Sending ack to ril.cpp [PHONE0]
+12-07 23:25:54.337 D/RILJ    ( 1108): [UNSL]< UNSOL_RESPONSE_CALL_STATE_CHANGED [PHONE0]
+12-07 23:25:54.337 D/RILJ    ( 1108): [0188]> GET_CURRENT_CALLS [PHONE0]
+12-07 23:25:54.337 D/RIL     (  681): onRequest: GET_CURRENT_CALLS, sState: 10
+12-07 23:25:54.337 D/AT      (  681): AT> AT+CLCC
+12-07 23:25:54.338 D/AT      (  681): AT< +CLCC: 1,0,2,1,0,6521,129
+12-07 23:25:54.338 D/AT      (  681): AT< OK
+12-07 23:25:54.338 D/RILJ    ( 1108): InCall VoicePrivacy is disabled [PHONE0]
+12-07 23:25:54.338 D/RILJ    ( 1108): [0188]< GET_CURRENT_CALLS {[id=1,DIALING,toa=129,norm,mo,0,nonvoc,noevp,,cli=1,,1,audioQuality=0] } [PHONE0]
+12-07 23:25:54.338 D/GsmCdmaConnection( 1108): [GsmCdmaConn] parent= DIALING, newParent= DIALING
+12-07 23:25:54.338 I/GsmCdmaConnection( 1108): update: forwardedNumber=null
+12-07 23:25:54.338 D/GsmCdmaConnection( 1108): [GsmCdmaConn] --dssds----null
+12-07 23:25:54.338 D/GsmCdmaConnection( 1108): [GsmCdmaConn] update: parent=DIALING, hasNewParent=false, wasConnectingInOrOut=true, wasHolding=false, isConnectingInOrOut=true, changed=false
+12-07 23:25:54.338 D/GsmCdmaCallTracker( 1108): [0] update phone state, old=OFFHOOK new=OFFHOOK
+12-07 23:25:54.839 D/RILJ    ( 1108): Unsol response received; Sending ack to ril.cpp [PHONE0]
+12-07 23:25:54.839 D/RILJ    ( 1108): [UNSL]< UNSOL_RESPONSE_CALL_STATE_CHANGED [PHONE0]
+12-07 23:25:54.839 D/RILJ    ( 1108): [0190]> GET_CURRENT_CALLS [PHONE0]
+12-07 23:25:54.840 D/RIL     (  681): onRequest: GET_CURRENT_CALLS, sState: 10
+12-07 23:25:54.840 D/AT      (  681): AT> AT+CLCC
+12-07 23:25:54.840 D/AT      (  681): AT< +CLCC: 1,0,2,1,0,6521,129
+12-07 23:25:54.840 D/AT      (  681): AT< OK
+12-07 23:25:54.840 D/RILJ    ( 1108): InCall VoicePrivacy is disabled [PHONE0]
+12-07 23:25:54.840 D/RILJ    ( 1108): [0190]< GET_CURRENT_CALLS {[id=1,DIALING,toa=129,norm,mo,0,nonvoc,noevp,,cli=1,,1,audioQuality=0] } [PHONE0]
+12-07 23:25:54.840 D/GsmCdmaConnection( 1108): [GsmCdmaConn] parent= DIALING, newParent= DIALING
+12-07 23:25:54.840 I/GsmCdmaConnection( 1108): update: forwardedNumber=null
+12-07 23:25:54.840 D/GsmCdmaConnection( 1108): [GsmCdmaConn] --dssds----null
+12-07 23:25:54.840 D/GsmCdmaConnection( 1108): [GsmCdmaConn] update: parent=DIALING, hasNewParent=false, wasConnectingInOrOut=true, wasHolding=false, isConnectingInOrOut=true, changed=false
+12-07 23:25:54.840 D/GsmCdmaCallTracker( 1108): [0] update phone state, old=OFFHOOK new=OFFHOOK
+12-07 23:25:55.341 D/RILJ    ( 1108): Unsol response received; Sending ack to ril.cpp [PHONE0]
+12-07 23:25:55.341 D/RILJ    ( 1108): [UNSL]< UNSOL_RESPONSE_CALL_STATE_CHANGED [PHONE0]
+12-07 23:25:55.341 D/RILJ    ( 1108): [0192]> GET_CURRENT_CALLS [PHONE0]
+12-07 23:25:55.341 D/RIL     (  681): onRequest: GET_CURRENT_CALLS, sState: 10
+12-07 23:25:55.341 D/AT      (  681): AT> AT+CLCC
+12-07 23:25:55.341 D/AT      (  681): AT< +CLCC: 1,0,2,1,0,6521,129
+12-07 23:25:55.341 D/AT      (  681): AT< OK
+12-07 23:25:55.341 D/RILJ    ( 1108): InCall VoicePrivacy is disabled [PHONE0]
+12-07 23:25:55.341 D/RILJ    ( 1108): [0192]< GET_CURRENT_CALLS {[id=1,DIALING,toa=129,norm,mo,0,nonvoc,noevp,,cli=1,,1,audioQuality=0] } [PHONE0]
+12-07 23:25:55.341 D/GsmCdmaConnection( 1108): [GsmCdmaConn] parent= DIALING, newParent= DIALING
+12-07 23:25:55.341 I/GsmCdmaConnection( 1108): update: forwardedNumber=null
+12-07 23:25:55.341 D/GsmCdmaConnection( 1108): [GsmCdmaConn] --dssds----null
+12-07 23:25:55.341 D/GsmCdmaConnection( 1108): [GsmCdmaConn] update: parent=DIALING, hasNewParent=false, wasConnectingInOrOut=true, wasHolding=false, isConnectingInOrOut=true, changed=false
+12-07 23:25:55.341 D/GsmCdmaCallTracker( 1108): [0] update phone state, old=OFFHOOK new=OFFHOOK
+12-07 23:25:55.783 D/AT      (  681): AT< RING
+12-07 23:25:55.784 D/RILJ    ( 1108): Unsol response received; Sending ack to ril.cpp [PHONE0]
+12-07 23:25:55.784 D/RILJ    ( 1108): [UNSL]< UNSOL_RESPONSE_CALL_STATE_CHANGED [PHONE0]
+12-07 23:25:55.784 D/RILJ    ( 1108): [0194]> GET_CURRENT_CALLS [PHONE0]
+12-07 23:25:55.784 D/RIL     (  681): onRequest: GET_CURRENT_CALLS, sState: 10
+12-07 23:25:55.784 D/AT      (  681): AT> AT+CLCC
+12-07 23:25:55.784 D/AT      (  681): AT< +CLCC: 1,0,0,1,0,6521,129
+12-07 23:25:55.784 D/AT      (  681): AT< OK
+12-07 23:25:55.784 D/RILJ    ( 1108): InCall VoicePrivacy is disabled [PHONE0]
+12-07 23:25:55.784 D/RILJ    ( 1108): [0194]< GET_CURRENT_CALLS {[id=1,ACTIVE,toa=129,norm,mo,0,nonvoc,noevp,,cli=1,,1,audioQuality=0] } [PHONE0]
+12-07 23:25:55.784 D/GsmCdmaConnection( 1108): [GsmCdmaConn] parent= DIALING, newParent= DIALING
+12-07 23:25:55.784 I/GsmCdmaConnection( 1108): update: forwardedNumber=null
+12-07 23:25:55.784 D/GsmCdmaConnection( 1108): [GsmCdmaConn] --dssds----null
+12-07 23:25:55.785 D/GsmCdmaConnection( 1108): [GsmCdmaConn] update: parent=ACTIVE, hasNewParent=false, wasConnectingInOrOut=true, wasHolding=false, isConnectingInOrOut=false, changed=true
+12-07 23:25:55.785 D/GsmCdmaConnection( 1108): [GsmCdmaConn] onConnectedInOrOut: connectTime=1796714755785
+12-07 23:25:55.785 D/GsmCdmaConnection( 1108): [GsmCdmaConn] releaseWakeLock
+12-07 23:25:55.785 D/GsmCdmaCallTracker( 1108): [0] update phone state, old=OFFHOOK new=OFFHOOK
+12-07 23:25:55.785 D/PhoneSwitcher( 1108): isPhoneInVoiceCallChanged from phoneId -1 to phoneId 0
+12-07 23:25:55.835 D/ImsManagerIM [0]( 1108): ImsService not up yet - timeout waiting for connection.
+12-07 23:25:55.836 D/EmergencyNumberTracker( 1108): [0]country:us
+12-07 23:25:55.836 D/EmergencyNumberTracker( 1108): [0]System property doesn't provide any emergency numbers. Use embedded logic for determining ones.
+12-07 23:25:55.837 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:55.837 D/EmergencyNumberTracker( 1108): [0]found sim in slotId: 0 subid: 1
+12-07 23:25:55.837 D/EmergencyNumberTracker( 1108): [0]Search results - inRilEccList:false inEmergencyNumberDb:false inEmergencyNumberTestList: false
+12-07 23:25:55.842 D/RILJ    ( 1108): Unsol response received; Sending ack to ril.cpp [PHONE0]
+12-07 23:25:55.842 D/RILJ    ( 1108): [UNSL]< UNSOL_RESPONSE_CALL_STATE_CHANGED [PHONE0]
+12-07 23:25:55.842 D/RILJ    ( 1108): [0196]> GET_CURRENT_CALLS [PHONE0]
+12-07 23:25:55.842 D/RIL     (  681): onRequest: GET_CURRENT_CALLS, sState: 10
+12-07 23:25:55.842 D/AT      (  681): AT> AT+CLCC
+12-07 23:25:55.842 D/AT      (  681): AT< +CLCC: 1,0,0,1,0,6521,129
+12-07 23:25:55.842 D/AT      (  681): AT< OK
+12-07 23:25:55.843 D/RILJ    ( 1108): InCall VoicePrivacy is disabled [PHONE0]
+12-07 23:25:55.843 D/RILJ    ( 1108): [0196]< GET_CURRENT_CALLS {[id=1,ACTIVE,toa=129,norm,mo,0,nonvoc,noevp,,cli=1,,1,audioQuality=0] } [PHONE0]
+12-07 23:25:55.843 D/GsmCdmaConnection( 1108): [GsmCdmaConn] parent= ACTIVE, newParent= ACTIVE
+12-07 23:25:55.843 I/GsmCdmaConnection( 1108): update: forwardedNumber=null
+12-07 23:25:55.843 D/GsmCdmaConnection( 1108): [GsmCdmaConn] --dssds----null
+12-07 23:25:55.843 D/GsmCdmaConnection( 1108): [GsmCdmaConn] update: parent=ACTIVE, hasNewParent=false, wasConnectingInOrOut=false, wasHolding=false, isConnectingInOrOut=false, changed=false
+12-07 23:25:55.843 D/GsmCdmaCallTracker( 1108): [0] update phone state, old=OFFHOOK new=OFFHOOK
+12-07 23:25:55.859 V/PhoneNumberUtils( 1707): formatNumber: defaultCountryIso: US
+12-07 23:25:55.863 V/PhoneNumberUtils( 1707): formatNumber: defaultCountryIso: US
+12-07 23:25:55.865 V/PhoneNumberUtils( 1707): formatNumber: defaultCountryIso: US
+12-07 23:25:55.868 V/PhoneNumberUtils( 1707): formatNumber: defaultCountryIso: US
+12-07 23:25:55.871 V/PhoneNumberUtils( 1707): formatNumber: defaultCountryIso: US
+12-07 23:26:01.581 D/SatelliteController( 1108): evaluateESOSProfilesPrioritization: allSubInfos.size()=1
+12-07 23:26:01.581 D/SatelliteController( 1108): evaluateESOSProfilesPrioritization: newSubsInfoListPerPriority.size()=0
+12-07 23:26:01.581 D/SatelliteController( 1108): evaluateESOSProfilesPrioritization: no satellite subscription available
+12-07 23:26:01.623 D/SatelliteController( 1108): evaluateESOSProfilesPrioritization: allSubInfos.size()=1
+12-07 23:26:01.623 D/SatelliteController( 1108): evaluateESOSProfilesPrioritization: newSubsInfoListPerPriority.size()=0
+12-07 23:26:01.623 D/SatelliteController( 1108): evaluateESOSProfilesPrioritization: no satellite subscription available
+12-07 23:26:01.768 D/SatelliteController( 1108): evaluateESOSProfilesPrioritization: allSubInfos.size()=1
+12-07 23:26:01.768 D/SatelliteController( 1108): evaluateESOSProfilesPrioritization: newSubsInfoListPerPriority.size()=0
+12-07 23:26:01.768 D/SatelliteController( 1108): evaluateESOSProfilesPrioritization: no satellite subscription available
+12-07 23:26:01.771 D/SatelliteController( 1108): evaluateESOSProfilesPrioritization: allSubInfos.size()=1
+12-07 23:26:01.771 D/SatelliteController( 1108): evaluateESOSProfilesPrioritization: newSubsInfoListPerPriority.size()=0
+12-07 23:26:01.771 D/SatelliteController( 1108): evaluateESOSProfilesPrioritization: no satellite subscription available
+12-07 23:26:01.994 D/AT      (  681): AT< +CSQ: 99,99,-1,-1,-1,-1,-1,99,97,2147483647,2147483647,2147483647,2147483647,2147483647,99,99,2147483647,2147483647,2147483647,2147483647,2147483647,2147483647
+12-07 23:26:01.995 D/SatelliteController( 1108): iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-07 23:26:03.091 D/SatelliteController( 1108): evaluateESOSProfilesPrioritization: allSubInfos.size()=1
+12-07 23:26:03.092 D/SatelliteController( 1108): evaluateESOSProfilesPrioritization: newSubsInfoListPerPriority.size()=0
+12-07 23:26:03.092 D/SatelliteController( 1108): evaluateESOSProfilesPrioritization: no satellite subscription available
+12-07 23:26:03.104 D/SatelliteController( 1108): evaluateESOSProfilesPrioritization: allSubInfos.size()=1
+12-07 23:26:03.104 D/SatelliteController( 1108): evaluateESOSProfilesPrioritization: newSubsInfoListPerPriority.size()=0
+12-07 23:26:03.104 D/SatelliteController( 1108): evaluateESOSProfilesPrioritization: no satellite subscription available
+12-07 23:26:04.329 D/SatelliteController( 1108): evaluateESOSProfilesPrioritization: allSubInfos.size()=1
+12-07 23:26:04.329 D/SatelliteController( 1108): evaluateESOSProfilesPrioritization: newSubsInfoListPerPriority.size()=0
+12-07 23:26:04.329 D/SatelliteController( 1108): evaluateESOSProfilesPrioritization: no satellite subscription available
+12-07 23:26:06.022 D/AT      (  681): AT< RING
+12-07 23:26:06.022 D/RILJ    ( 1108): Unsol response received; Sending ack to ril.cpp [PHONE0]
+12-07 23:26:06.023 D/RILJ    ( 1108): [UNSL]< UNSOL_RESPONSE_CALL_STATE_CHANGED [PHONE0]
+12-07 23:26:06.023 D/RILJ    ( 1108): [0198]> GET_CURRENT_CALLS [PHONE0]
+12-07 23:26:06.023 D/RIL     (  681): onRequest: GET_CURRENT_CALLS, sState: 10
+12-07 23:26:06.023 D/AT      (  681): AT> AT+CLCC
+12-07 23:26:06.023 D/AT      (  681): AT< OK
+12-07 23:26:06.023 D/RILJ    ( 1108): [0198]< GET_CURRENT_CALLS {} [PHONE0]
+12-07 23:26:06.024 D/RILJ    ( 1108): [0199]> LAST_CALL_FAIL_CAUSE [PHONE0]
+12-07 23:26:06.024 D/RIL     (  681): onRequest: LAST_CALL_FAIL_CAUSE, sState: 10
+12-07 23:26:06.024 D/RIL     (  681): Request not supported. Tech: 32
+12-07 23:26:06.024 E/RILC    (  681): getLastCallFailCauseResponse Invalid response: NULL
+12-07 23:26:06.024 D/GsmCdmaCallTracker( 1108): [0] update phone state, old=OFFHOOK new=OFFHOOK
+12-07 23:26:06.024 D/RILJ    ( 1108): [0199]< LAST_CALL_FAIL_CAUSE error 6 [PHONE0]
+12-07 23:26:06.024 D/RilRequest( 1108): [0199]< LAST_CALL_FAIL_CAUSE error: com.android.internal.telephony.CommandException: REQUEST_NOT_SUPPORTED ret=com.android.internal.telephony.LastCallFailCause@a2c83de causeCode: 0 vendorCause:  result={ when=-1m12s125ms what=5 target=com.android.internal.telephony.GsmCdmaCallTracker }
+12-07 23:26:06.024 D/GsmCdmaConnection( 1108): onDisconnect: cause=2
+12-07 23:26:06.024 I/Connection( 1108): notifyDisconnect: callId=TC@1_1, reason=2
+12-07 23:26:06.025 D/GsmCdmaCallTracker( 1108): [0] update phone state, old=OFFHOOK new=IDLE
+12-07 23:26:06.026 D/CallAnalyticsProvider( 1108): Insertion for Success Call
+12-07 23:26:06.027 D/CallAnalyticsProvider( 1108): Updated Count = 4
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): Add new voice call session: band_at_end: 0
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): bearer_at_end: 1
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): bearer_at_start: 1
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): call_composer_status: 1
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): call_duration: 1
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): carrier_id: 2256
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): codec_bitmask: 0
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): concurrent_call_count_at_end: 0
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): concurrent_call_count_at_start: 0
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): direction: 1
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): disconnect_extra_code: 16
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): disconnect_extra_message: ""
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): disconnect_reason_code: 2
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): fold_state: 1
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): handover_in_progress: false
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): is_emergency: false
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): is_esim: false
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): is_iwlan_cross_sim_at_connected: false
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): is_iwlan_cross_sim_at_end: false
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): is_iwlan_cross_sim_at_start: false
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): is_multi_sim: false
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): is_multiparty: false
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): is_ntn: false
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): is_roaming: false
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): last_known_rat: 13
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): main_codec_quality: 0
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): precise_call_state_on_setup: 2
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): rat_at_connected: 13
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): rat_at_end: 13
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): rat_at_start: 13
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): rat_switch_count: 0
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): rat_switch_count_after_connected: 0
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): rtt_enabled: false
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): setup_begin_millis: 0
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): setup_duration_millis: 4963
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): setup_failed: false
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): signal_strength_at_end: 4
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): sim_slot_index: 0
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): srvcc_cancellation_count: 0
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): srvcc_completed: false
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): srvcc_failure_count: 0
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): supports_business_call_composer: false
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): video_enabled: false
+12-07 23:26:06.027 D/PersistAtomsStorage( 1108): vonr_enabled: false
+12-07 23:26:06.028 D/CallAnalytics( 1108): [Normal Call, Success, NORMAL, (2), LTE, (13), 0]
+12-07 23:26:06.029 D/DSMGR-0 ( 1108): mIsDataEnabled=true, prevDataEnabled=true
+12-07 23:26:06.030 D/DN-100-C( 1108): ConnectedState: updateNetworkCapabilities: Capabilities not changed.
+12-07 23:26:06.030 D/PhoneSwitcher( 1108): isPhoneInVoiceCallChanged from phoneId 0 to phoneId -1
+12-07 23:26:06.031 D/DNC-0   ( 1108): Re-evaluating 1 existing data networks due to VOICE_CALL_ENDED
+12-07 23:26:06.031 D/DNC-0   ( 1108): Evaluated [DataNetwork: DN-100-C, akcell.mobi, state=ConnectedState], Data evaluation: evaluation reason:VOICE_CALL_ENDED, Data allowed reason: NORMAL, candidate profile=null, time=23:26:06.031
+12-07 23:26:06.032 V/PhoneNumberUtils(  768): formatNumber: defaultCountryIso: US
+12-07 23:26:06.045 V/PhoneNumberUtils( 1707): formatNumber: defaultCountryIso: US
+12-07 23:26:06.068 V/PhoneNumberUtils( 1707): formatNumber: defaultCountryIso: US
+12-07 23:26:06.069 V/PhoneNumberUtils( 1707): formatNumber: defaultCountryIso: US
+12-07 23:26:06.531 D/DNC-0   ( 1108): Re-evaluating 0 unsatisfied network requests in 0 groups,  due to VOICE_CALL_ENDED

@@ -1,0 +1,9 @@
+23:25:19 phone 1: dial 6520 -> @modem_simulator1001
+23:25:19 phone 2: dial 6521 -> @modem_simulator1002
+23:25:19 Bridge up. Ctrl-C to stop.
+23:25:50 connection into phone 2 (6521) -> @modem_simulator1002
+23:25:50   to 6521: REM0
+23:25:50   to 6521: AT+REMOTECALL=4,0,0,"6520",129
+23:25:55 from 6521: AT+REMOTECALL=0,0,0,"6521",0
+23:26:05 from 6521: AT+REMOTECALL=6,0,0,"6521",0
+23:26:05 connection into phone 2 (6521) closed

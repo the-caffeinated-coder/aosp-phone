@@ -1,0 +1,13 @@
+00:21:52.037 >> phone 1 texts 6521: Test 1 from 6520 at 00:21:52
+     subId 1:
+     Result: Parcel(	00000000    '....')
+00:22:22.054 >> phone 2 texts 6520: Reply 2 from 6521 at 00:22:22
+     subId 1:
+     Result: Parcel(	00000000    '....')
+00:22:27.587 >> texts stored on both phones
+     phone 6520:
+     Row: 0 type=1, address=6521, body=Reply 2 from 6521 at 00:22:22
+     Row: 1 type=2, address=6521, body=Test 1 from 6520 at 00:21:52
+     phone 6521:
+     Row: 0 type=2, address=6520, body=Reply 2 from 6521 at 00:22:22
+     Row: 1 type=1, address=6520, body=Test 1 from 6520 at 00:21:52

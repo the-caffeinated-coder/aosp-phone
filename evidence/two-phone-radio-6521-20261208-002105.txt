@@ -1,0 +1,243 @@
+--------- beginning of radio
+12-08 00:21:01.920 D/SatelliteController( 1140): iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-08 00:21:11.919 D/AT      (  690): AT< +CSQ: 99,99,-1,-1,-1,-1,-1,99,121,2147483647,2147483647,2147483647,2147483647,2147483647,99,99,2147483647,2147483647,2147483647,2147483647,2147483647,2147483647
+12-08 00:21:11.920 D/SatelliteController( 1140): iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-08 00:21:16.225 D/DN-100-C( 1140): ConnectedState: onBandwidthUpdated: downlinkBandwidthKbps=-1, uplinkBandwidthKbps=-1
+12-08 00:21:16.226 D/DN-100-C( 1140): ConnectedState: updateNetworkCapabilities: Capabilities not changed.
+12-08 00:21:21.919 D/AT      (  690): AT< +CSQ: 99,99,-1,-1,-1,-1,-1,99,126,2147483647,2147483647,2147483647,2147483647,2147483647,99,99,2147483647,2147483647,2147483647,2147483647,2147483647,2147483647
+12-08 00:21:21.920 D/SatelliteController( 1140): iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-08 00:21:31.919 D/AT      (  690): AT< +CSQ: 99,99,-1,-1,-1,-1,-1,99,44,2147483647,2147483647,2147483647,2147483647,2147483647,99,99,2147483647,2147483647,2147483647,2147483647,2147483647,2147483647
+12-08 00:21:31.920 D/SatelliteController( 1140): iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-08 00:21:31.921 D/DN-100-C( 1140): ConnectedState: onBandwidthUpdated: downlinkBandwidthKbps=-1, uplinkBandwidthKbps=-1
+12-08 00:21:31.922 D/DN-100-C( 1140): ConnectedState: updateNetworkCapabilities: Capabilities not changed.
+12-08 00:21:41.919 D/AT      (  690): AT< +CSQ: 99,99,-1,-1,-1,-1,-1,99,49,2147483647,2147483647,2147483647,2147483647,2147483647,99,99,2147483647,2147483647,2147483647,2147483647,2147483647,2147483647
+12-08 00:21:41.920 D/SatelliteController( 1140): iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-08 00:21:51.919 D/AT      (  690): AT< +CSQ: 99,99,-1,-1,-1,-1,-1,99,54,2147483647,2147483647,2147483647,2147483647,2147483647,99,99,2147483647,2147483647,2147483647,2147483647,2147483647,2147483647
+12-08 00:21:51.921 D/SatelliteController( 1140): iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-08 00:21:51.934 D/AT      (  690): AT< +CMT: 0
+12-08 00:21:51.934 D/AT      (  690): AT< 00240481560200006221800012252b1CD4F29C0E8A81CCF2771B64ABC960A0301D0483E964315D4D06
+12-08 00:21:51.935 D/RILJ    ( 1140): Unsol response received; Sending ack to ril.cpp [PHONE0]
+12-08 00:21:51.935 D/RILJ    ( 1140): [UNSL]< UNSOL_RESPONSE_NEW_SMS [PHONE0]
+12-08 00:21:51.936 D/GsmInboundSmsHandler( 1140): IdleState.processMessage: processing EVENT_NEW_SMS
+12-08 00:21:51.936 D/GsmInboundSmsHandler( 1140): IdleState.exit: acquired wakelock, leaving IdleState
+12-08 00:21:51.936 D/GsmInboundSmsHandler( 1140): DeliveringState.enter: entering DeliveringState
+12-08 00:21:51.936 D/GsmInboundSmsHandler( 1140): DeliveringState.processMessage: processing EVENT_NEW_SMS
+12-08 00:21:51.936 D/SatelliteController( 1140): iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-08 00:21:51.945 D/GsmInboundSmsHandler( 1140): addTrackerToRawTable: URI of new row: content://sms/raw/1, {x-message-id:1415172524403662593}
+12-08 00:21:51.946 D/SatelliteController( 1140): iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-08 00:21:51.947 D/RILJ    ( 1140): [0181]> SMS_ACKNOWLEDGE success = true cause = 0 [PHONE0]
+12-08 00:21:51.947 D/GsmInboundSmsHandler( 1140): DeliveringState.processMessage: processing EVENT_BROADCAST_SMS
+12-08 00:21:51.947 D/RIL     (  690): onRequest: SMS_ACKNOWLEDGE, sState: 10
+12-08 00:21:51.947 D/RIL     (  690): getSIMStatus(). sState: 10
+12-08 00:21:51.947 D/AT      (  690): AT> AT+CPIN?
+12-08 00:21:51.947 D/AT      (  690): AT< +CPIN: READY
+12-08 00:21:51.948 D/AT      (  690): AT< OK
+12-08 00:21:51.948 D/AT      (  690): AT> AT+CNMA=1
+12-08 00:21:51.949 D/AT      (  690): AT< OK
+12-08 00:21:51.950 D/RILJ    ( 1140): [0181]< SMS_ACKNOWLEDGE  [PHONE0]
+12-08 00:21:51.952 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:21:51.952 E/EmergencyNumberTracker( 1140): [0]getEmergencyNumberListFromEccListDatabaseAndTest: radio indication is unavailable in 1.4 HAL.
+12-08 00:21:51.952 E/EmergencyNumber( 1140): Found unexpected duplicate numbers [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=] vs [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=]
+12-08 00:21:51.952 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:21:51.952 E/EmergencyNumberTracker( 1140): [0]getEmergencyNumberListFromEccListDatabaseAndTest: radio indication is unavailable in 1.4 HAL.
+12-08 00:21:51.952 E/EmergencyNumber( 1140): Found unexpected duplicate numbers [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=] vs [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=]
+12-08 00:21:51.954 D/EmergencyNumberTracker( 1140): [0]country:us
+12-08 00:21:51.954 D/EmergencyNumberTracker( 1140): [0]System property doesn't provide any emergency numbers. Use embedded logic for determining ones.
+12-08 00:21:51.954 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:21:51.954 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:21:51.954 D/EmergencyNumberTracker( 1140): [0]Search results - inRilEccList:false inEmergencyNumberDb:false inEmergencyNumberTestList: false
+12-08 00:21:51.954 D/EmergencyNumberTracker( 1140): [0]country:us
+12-08 00:21:51.954 D/EmergencyNumberTracker( 1140): [0]System property doesn't provide any emergency numbers. Use embedded logic for determining ones.
+12-08 00:21:51.954 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:21:51.954 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:21:51.955 D/EmergencyNumberTracker( 1140): [0]Search results - inRilEccList:false inEmergencyNumberDb:false inEmergencyNumberTestList: false
+12-08 00:21:51.958 D/EmergencyNumberTracker( 1140): [0]country:us
+12-08 00:21:51.958 D/EmergencyNumberTracker( 1140): [0]System property doesn't provide any emergency numbers. Use embedded logic for determining ones.
+12-08 00:21:51.958 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:21:51.958 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:21:51.958 D/EmergencyNumberTracker( 1140): [0]Search results - inRilEccList:false inEmergencyNumberDb:false inEmergencyNumberTestList: false
+12-08 00:21:51.958 D/PersistAtomsStorage( 1140): Add new incoming SMS atom: blocked: false
+12-08 00:21:51.958 D/PersistAtomsStorage( 1140): carrier_id: 2256
+12-08 00:21:51.958 D/PersistAtomsStorage( 1140): count: 1
+12-08 00:21:51.958 D/PersistAtomsStorage( 1140): error: 0
+12-08 00:21:51.958 D/PersistAtomsStorage( 1140): hash_code: 1148963526
+12-08 00:21:51.958 D/PersistAtomsStorage( 1140): is_emergency: false
+12-08 00:21:51.958 D/PersistAtomsStorage( 1140): is_esim: false
+12-08 00:21:51.958 D/PersistAtomsStorage( 1140): is_managed_profile: false
+12-08 00:21:51.958 D/PersistAtomsStorage( 1140): is_multi_sim: false
+12-08 00:21:51.958 D/PersistAtomsStorage( 1140): is_ntn: false
+12-08 00:21:51.958 D/PersistAtomsStorage( 1140): is_roaming: false
+12-08 00:21:51.958 D/PersistAtomsStorage( 1140): message_id: 1415172524403662593
+12-08 00:21:51.958 D/PersistAtomsStorage( 1140): rat: 13
+12-08 00:21:51.958 D/PersistAtomsStorage( 1140): received_parts: 1
+12-08 00:21:51.958 D/PersistAtomsStorage( 1140): sim_slot_index: 0
+12-08 00:21:51.958 D/PersistAtomsStorage( 1140): sms_format: 1
+12-08 00:21:51.958 D/PersistAtomsStorage( 1140): sms_tech: 1
+12-08 00:21:51.958 D/PersistAtomsStorage( 1140): sms_type: 0
+12-08 00:21:51.958 D/PersistAtomsStorage( 1140): total_parts: 1
+12-08 00:21:51.958 D/SmsMmsAnalytics( 1140):  smsSource = 0
+12-08 00:21:51.959 D/SmsMmsAnalytics( 1140): SlotInfo =0 Type = SMS Incoming Status = Success RAT LTE (13 ) Failure Reason = NA
+12-08 00:21:51.959 D/SmsMmsAnalyticsProvider( 1140): SlotID=0 SmsMmsType=SMS Incoming FailureReason=NA SmsMmsStatus=Success RAT=LTE ReleaseVersion=eng.user LogDate=2026-12-08
+12-08 00:21:51.959 D/SmsMmsAnalyticsProvider( 1140): Success Entry Data for Sms/Mms: SlotID=0 SmsMmsType=SMS Incoming FailureReason=NA SmsMmsStatus=Success RAT=LTE ReleaseVersion=eng.user LogDate=2026-12-08
+12-08 00:21:51.961 V/GsmInboundSmsHandler::CarrierServicesSmsFilter( 1140): getCarrierAppPackageForFiltering: Unable to find carrierPackages: [] or systemPackages: [], id: 1415172524403662593
+12-08 00:21:51.967 D/GsmInboundSmsHandler( 1140): Delivering SMS to: com.android.messaging com.android.messaging.receiver.SmsDeliverReceiver, {x-message-id:1415172524403662593}
+12-08 00:21:51.967 V/Telephony( 1140): getMessagesFromIntent
+12-08 00:21:51.970 D/GsmInboundSmsHandler( 1140): WaitingState.enter: entering WaitingState
+12-08 00:21:51.970 D/GsmInboundSmsHandler( 1140): WaitingState.processMessage: processing EVENT_RETURN_TO_IDLE
+12-08 00:21:51.970 D/GsmInboundSmsHandler( 1140): WaitingState.processMessage: processing EVENT_UPDATE_TRACKER
+12-08 00:21:51.976 V/Telephony( 1958): getMessagesFromIntent with valid subId : 1
+12-08 00:21:51.980 D/GsmInboundSmsHandler( 1140): Ordered broadcast completed for android.provider.Telephony.SMS_DELIVER in: 11 ms
+12-08 00:21:51.983 D/GsmInboundSmsHandler( 1140): Ordered broadcast completed for android.provider.Telephony.SMS_RECEIVED in: 1 ms
+12-08 00:21:51.983 D/GsmInboundSmsHandler( 1140): successful broadcast, deleting from raw table.
+12-08 00:21:51.984 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:21:51.984 E/EmergencyNumberTracker( 1140): [0]getEmergencyNumberListFromEccListDatabaseAndTest: radio indication is unavailable in 1.4 HAL.
+12-08 00:21:51.984 E/EmergencyNumber( 1140): Found unexpected duplicate numbers [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=] vs [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=]
+12-08 00:21:51.984 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:21:51.984 E/EmergencyNumberTracker( 1140): [0]getEmergencyNumberListFromEccListDatabaseAndTest: radio indication is unavailable in 1.4 HAL.
+12-08 00:21:51.984 E/EmergencyNumber( 1140): Found unexpected duplicate numbers [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=] vs [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=]
+12-08 00:21:51.986 D/GsmInboundSmsHandler( 1140): Deleted 1 rows from raw table.
+12-08 00:21:51.986 D/GsmInboundSmsHandler( 1140): WaitingState.processMessage: processing EVENT_BROADCAST_COMPLETE
+12-08 00:21:51.986 D/GsmInboundSmsHandler( 1140): WaitingState.exit: leaving WaitingState
+12-08 00:21:51.986 D/GsmInboundSmsHandler( 1140): DeliveringState.exit: leaving DeliveringState
+12-08 00:21:51.986 D/GsmInboundSmsHandler( 1140): DeliveringState.enter: entering DeliveringState
+12-08 00:21:51.986 D/GsmInboundSmsHandler( 1140): DeliveringState.processMessage: processing EVENT_RETURN_TO_IDLE
+12-08 00:21:51.986 D/GsmInboundSmsHandler( 1140): DeliveringState.exit: leaving DeliveringState
+12-08 00:21:51.986 D/GsmInboundSmsHandler( 1140): IdleState.enter: entering IdleState
+12-08 00:21:51.988 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:21:51.988 E/EmergencyNumberTracker( 1140): [0]getEmergencyNumberListFromEccListDatabaseAndTest: radio indication is unavailable in 1.4 HAL.
+12-08 00:21:51.988 E/EmergencyNumber( 1140): Found unexpected duplicate numbers [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=] vs [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=]
+12-08 00:21:51.988 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:21:51.988 E/EmergencyNumberTracker( 1140): [0]getEmergencyNumberListFromEccListDatabaseAndTest: radio indication is unavailable in 1.4 HAL.
+12-08 00:21:51.988 E/EmergencyNumber( 1140): Found unexpected duplicate numbers [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=] vs [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=]
+12-08 00:21:51.995 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:21:51.995 E/EmergencyNumberTracker( 1140): [0]getEmergencyNumberListFromEccListDatabaseAndTest: radio indication is unavailable in 1.4 HAL.
+12-08 00:21:51.995 E/EmergencyNumber( 1140): Found unexpected duplicate numbers [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=] vs [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=]
+12-08 00:21:51.995 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:21:51.995 E/EmergencyNumberTracker( 1140): [0]getEmergencyNumberListFromEccListDatabaseAndTest: radio indication is unavailable in 1.4 HAL.
+12-08 00:21:51.995 E/EmergencyNumber( 1140): Found unexpected duplicate numbers [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=] vs [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=]
+12-08 00:21:52.010 D/EmergencyNumberTracker( 1140): [0]country:us
+12-08 00:21:52.010 D/EmergencyNumberTracker( 1140): [0]System property doesn't provide any emergency numbers. Use embedded logic for determining ones.
+12-08 00:21:52.010 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:21:52.010 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:21:52.010 D/EmergencyNumberTracker( 1140): [0]Search results - inRilEccList:false inEmergencyNumberDb:false inEmergencyNumberTestList: false
+12-08 00:21:52.023 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:21:52.023 E/EmergencyNumberTracker( 1140): [0]getEmergencyNumberListFromEccListDatabaseAndTest: radio indication is unavailable in 1.4 HAL.
+12-08 00:21:52.023 E/EmergencyNumber( 1140): Found unexpected duplicate numbers [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=] vs [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=]
+12-08 00:21:52.023 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:21:52.023 E/EmergencyNumberTracker( 1140): [0]getEmergencyNumberListFromEccListDatabaseAndTest: radio indication is unavailable in 1.4 HAL.
+12-08 00:21:52.023 E/EmergencyNumber( 1140): Found unexpected duplicate numbers [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=] vs [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=]
+12-08 00:21:54.986 D/GsmInboundSmsHandler( 1140): IdleState.processMessage: processing EVENT_RELEASE_WAKELOCK
+12-08 00:21:54.987 D/GsmInboundSmsHandler( 1140): IdleState.processMessage: EVENT_RELEASE_WAKELOCK: mWakeLock released
+12-08 00:22:01.919 D/AT      (  690): AT< +CSQ: 99,99,-1,-1,-1,-1,-1,99,59,2147483647,2147483647,2147483647,2147483647,2147483647,99,99,2147483647,2147483647,2147483647,2147483647,2147483647,2147483647
+12-08 00:22:01.921 D/SatelliteController( 1140): iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-08 00:22:11.920 D/AT      (  690): AT< +CSQ: 99,99,-1,-1,-1,-1,-1,99,64,2147483647,2147483647,2147483647,2147483647,2147483647,99,99,2147483647,2147483647,2147483647,2147483647,2147483647,2147483647
+12-08 00:22:11.920 D/SatelliteController( 1140): iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-08 00:22:21.920 D/AT      (  690): AT< +CSQ: 99,99,-1,-1,-1,-1,-1,99,68,2147483647,2147483647,2147483647,2147483647,2147483647,99,99,2147483647,2147483647,2147483647,2147483647,2147483647,2147483647
+12-08 00:22:21.924 D/SatelliteController( 1140): iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-08 00:22:21.938 D/SmsController( 1140): sendTextForSubscriber caller=com.android.shell
+12-08 00:22:21.938 D/SmsController( 1140): sendTextForSubscriber: caller has INTERACT_ACROSS_USERS_FULL? true
+12-08 00:22:21.939 D/SmsController( 1140): sendTextForSubscriber iccSmsIntMgr Subscription: 1 {x-message-id:0}
+12-08 00:22:21.939 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:22:21.939 E/EmergencyNumberTracker( 1140): [0]getEmergencyNumberListFromEccListDatabaseAndTest: radio indication is unavailable in 1.4 HAL.
+12-08 00:22:21.939 E/EmergencyNumber( 1140): Found unexpected duplicate numbers [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=] vs [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=]
+12-08 00:22:21.940 D/SmsPermissions( 1140): Caller is not a default SMS application
+12-08 00:22:21.940 D/RILJ    ( 1140): [0182]> GET_SMSC_ADDRESS [PHONE0]
+12-08 00:22:21.940 D/RIL     (  690): onRequest: GET_SMSC_ADDRESS, sState: 10
+12-08 00:22:21.940 D/AT      (  690): AT> AT+CSCA?
+12-08 00:22:21.941 D/AT      (  690): AT< +CSCA: ,0
+12-08 00:22:21.941 D/AT      (  690): AT< OK
+12-08 00:22:21.941 D/RILJ    ( 1140): [0182]< GET_SMSC_ADDRESS  [PHONE0]
+12-08 00:22:21.941 D/SatelliteController( 1140): iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-08 00:22:21.941 D/SatelliteController( 1140): iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-08 00:22:21.941 D/SmsDispatchersController( 1140): sendTextInternal: messageId=0, uniqueMessageId=0
+12-08 00:22:21.941 D/ImsSmsDispatcher [0]( 1140): isAvailable: up=false, reg= false, cap= false
+12-08 00:22:21.941 D/EmergencyNumberTracker( 1140): [0]country:us
+12-08 00:22:21.941 D/EmergencyNumberTracker( 1140): [0]System property doesn't provide any emergency numbers. Use embedded logic for determining ones.
+12-08 00:22:21.941 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:22:21.941 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:22:21.941 D/EmergencyNumberTracker( 1140): [0]Search results - inRilEccList:false inEmergencyNumberDb:false inEmergencyNumberTestList: false
+12-08 00:22:21.941 I/ImsSmsDispatcher [0]( 1140): [Pdpixd5_OtSN6LEDQDOctWZmkyc] is not emergency number
+12-08 00:22:21.942 D/ImsSmsDispatcher [0]( 1140): isAvailable: up=false, reg= false, cap= false
+12-08 00:22:21.942 D/SMSDispatcher( 1140): sendText id: {x-message-id:0}
+12-08 00:22:21.942 I/SMSDispatcher( 1140): bool.config_stk_sms_send_support= false
+12-08 00:22:21.943 D/EmergencyNumberTracker( 1140): [0]country:us
+12-08 00:22:21.943 D/EmergencyNumberTracker( 1140): [0]System property doesn't provide any emergency numbers. Use embedded logic for determining ones.
+12-08 00:22:21.943 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:22:21.943 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:22:21.943 D/EmergencyNumberTracker( 1140): [0]Search results - inRilEccList:false inEmergencyNumberDb:false inEmergencyNumberTestList: false
+12-08 00:22:21.945 D/ImsSmsDispatcher [0]( 1140): isAvailable: up=false, reg= false, cap= false
+12-08 00:22:21.945 D/GsmSMSDispatcher( 1140): sendSms:  isIms()=false mRetryCount=0 mImsRetry=0 mMessageRef=0 mUsesImsServiceForIms=false SS=0 {x-message-id:0}
+12-08 00:22:21.945 D/ImsSmsDispatcher [0]( 1140): isAvailable: up=false, reg= false, cap= false
+12-08 00:22:21.945 D/ImsSmsDispatcher [0]( 1140): isAvailable: up=false, reg= false, cap= false
+12-08 00:22:21.946 D/RILJ    ( 1140): [0183]> SEND_SMS [PHONE0]
+12-08 00:22:21.946 D/RIL     (  690): onRequest: SEND_SMS, sState: 10
+12-08 00:22:21.946 D/RIL     (  690): getSIMStatus(). sState: 10
+12-08 00:22:21.946 D/AT      (  690): AT> AT+CPIN?
+12-08 00:22:21.946 D/AT      (  690): AT< +CPIN: READY
+12-08 00:22:21.946 D/AT      (  690): AT< OK
+12-08 00:22:21.946 D/RIL     (  690): requestSendSMS datalen =16
+12-08 00:22:21.946 D/AT      (  690): AT> AT+CMGS=35
+12-08 00:22:21.946 D/AT      (  690): AT< > 
+12-08 00:22:21.946 D/AT      (  690): AT> 0001000481560200001DD2329C9D07C94066F9BB0DB2D5643150980E82C17432994E2603^Z
+12-08 00:22:21.947 D/AT      (  690): AT< +CMGS: 2
+12-08 00:22:21.947 D/AT      (  690): AT< OK
+12-08 00:22:21.947 D/EmergencyNumberTracker( 1140): [0]country:us
+12-08 00:22:21.947 D/EmergencyNumberTracker( 1140): [0]System property doesn't provide any emergency numbers. Use embedded logic for determining ones.
+12-08 00:22:21.947 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:22:21.947 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:22:21.947 D/EmergencyNumberTracker( 1140): [0]Search results - inRilEccList:false inEmergencyNumberDb:false inEmergencyNumberTestList: false
+12-08 00:22:21.947 D/RILJ    ( 1140): [0183]< SEND_SMS { mMessageRef = 2, mErrorCode = 0, mAckPdu = , {x-message-id:0}} [PHONE0]
+12-08 00:22:21.949 D/SMSDispatcher( 1140): Persist SMS into SENT
+12-08 00:22:21.950 D/EmergencyNumberTracker( 1140): [0]country:us
+12-08 00:22:21.951 D/EmergencyNumberTracker( 1140): [0]System property doesn't provide any emergency numbers. Use embedded logic for determining ones.
+12-08 00:22:21.951 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:22:21.951 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:22:21.951 D/EmergencyNumberTracker( 1140): [0]Search results - inRilEccList:false inEmergencyNumberDb:false inEmergencyNumberTestList: false
+12-08 00:22:21.966 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:22:21.966 E/EmergencyNumberTracker( 1140): [0]getEmergencyNumberListFromEccListDatabaseAndTest: radio indication is unavailable in 1.4 HAL.
+12-08 00:22:21.966 E/EmergencyNumber( 1140): Found unexpected duplicate numbers [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=] vs [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=]
+12-08 00:22:21.966 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:22:21.966 E/EmergencyNumberTracker( 1140): [0]getEmergencyNumberListFromEccListDatabaseAndTest: radio indication is unavailable in 1.4 HAL.
+12-08 00:22:21.966 E/EmergencyNumber( 1140): Found unexpected duplicate numbers [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=] vs [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=]
+12-08 00:22:21.968 D/EmergencyNumberTracker( 1140): [0]country:us
+12-08 00:22:21.968 D/EmergencyNumberTracker( 1140): [0]System property doesn't provide any emergency numbers. Use embedded logic for determining ones.
+12-08 00:22:21.968 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:22:21.968 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:22:21.968 D/EmergencyNumberTracker( 1140): [0]Search results - inRilEccList:false inEmergencyNumberDb:false inEmergencyNumberTestList: false
+12-08 00:22:21.969 D/SatelliteController( 1140): iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-08 00:22:21.969 D/EmergencyNumberTracker( 1140): [0]country:us
+12-08 00:22:21.969 D/EmergencyNumberTracker( 1140): [0]System property doesn't provide any emergency numbers. Use embedded logic for determining ones.
+12-08 00:22:21.969 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:22:21.969 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:22:21.969 D/EmergencyNumberTracker( 1140): [0]Search results - inRilEccList:false inEmergencyNumberDb:false inEmergencyNumberTestList: false
+12-08 00:22:21.969 D/PersistAtomsStorage( 1140): Add new outgoing SMS atom: carrier_id: 2256
+12-08 00:22:21.969 D/PersistAtomsStorage( 1140): count: 1
+12-08 00:22:21.969 D/PersistAtomsStorage( 1140): error_code: -1
+12-08 00:22:21.969 D/PersistAtomsStorage( 1140): hash_code: -833000774
+12-08 00:22:21.969 D/PersistAtomsStorage( 1140): interval_millis: 26
+12-08 00:22:21.969 D/PersistAtomsStorage( 1140): is_emergency: false
+12-08 00:22:21.969 D/PersistAtomsStorage( 1140): is_esim: false
+12-08 00:22:21.969 D/PersistAtomsStorage( 1140): is_from_default_app: false
+12-08 00:22:21.969 D/PersistAtomsStorage( 1140): is_managed_profile: false
+12-08 00:22:21.969 D/PersistAtomsStorage( 1140): is_multi_sim: false
+12-08 00:22:21.969 D/PersistAtomsStorage( 1140): is_ntn: false
+12-08 00:22:21.969 D/PersistAtomsStorage( 1140): is_roaming: false
+12-08 00:22:21.969 D/PersistAtomsStorage( 1140): message_id: 5906549896257069401
+12-08 00:22:21.969 D/PersistAtomsStorage( 1140): network_error_code: -1
+12-08 00:22:21.969 D/PersistAtomsStorage( 1140): rat: 13
+12-08 00:22:21.969 D/PersistAtomsStorage( 1140): retry_id: 0
+12-08 00:22:21.969 D/PersistAtomsStorage( 1140): send_error_code: 0
+12-08 00:22:21.969 D/PersistAtomsStorage( 1140): send_result: 1
+12-08 00:22:21.969 D/PersistAtomsStorage( 1140): sim_slot_index: 0
+12-08 00:22:21.969 D/PersistAtomsStorage( 1140): sms_format: 1
+12-08 00:22:21.969 D/PersistAtomsStorage( 1140): sms_tech: 1
+12-08 00:22:21.969 D/SmsMmsAnalytics( 1140): Is Over Ims = false sendErrorCode = 0SlotInfo =0
+12-08 00:22:21.970 D/SmsMmsAnalytics( 1140): SlotInfo = 0 Type = SMS Outgoing Status = SuccessRAT LTE 13Failure Reason = NA
+12-08 00:22:21.970 D/SmsMmsAnalyticsProvider( 1140): SlotID=0 SmsMmsType=SMS Outgoing FailureReason=NA SmsMmsStatus=Success RAT=LTE ReleaseVersion=eng.user LogDate=2026-12-08
+12-08 00:22:21.970 D/SmsMmsAnalyticsProvider( 1140): Success Entry Data for Sms/Mms: SlotID=0 SmsMmsType=SMS Outgoing FailureReason=NA SmsMmsStatus=Success RAT=LTE ReleaseVersion=eng.user LogDate=2026-12-08
+12-08 00:22:28.563 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:22:28.563 E/EmergencyNumberTracker( 1140): [0]getEmergencyNumberListFromEccListDatabaseAndTest: radio indication is unavailable in 1.4 HAL.
+12-08 00:22:28.564 E/EmergencyNumber( 1140): Found unexpected duplicate numbers [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=] vs [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=]
+12-08 00:22:28.564 D/EmergencyNumberTracker( 1140): [0]found sim in slotId: 0 subid: 1
+12-08 00:22:28.564 E/EmergencyNumberTracker( 1140): [0]getEmergencyNumberListFromEccListDatabaseAndTest: radio indication is unavailable in 1.4 HAL.
+12-08 00:22:28.564 E/EmergencyNumber( 1140): Found unexpected duplicate numbers [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=] vs [EmergencyNumber: 911, countryIso=us, mnc=, src=db , routing=emergency, categories=ambulance fire police , urns=]

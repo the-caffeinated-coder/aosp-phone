@@ -1,0 +1,3 @@
+# Python bytecode from running or checking the scripts
+__pycache__/
+*.pyc

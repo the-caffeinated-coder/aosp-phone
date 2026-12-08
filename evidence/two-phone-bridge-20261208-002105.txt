@@ -1,0 +1,12 @@
+00:21:07 phone 1: dial 6520 -> @modem_simulator1001
+00:21:07 phone 2: dial 6521 -> @modem_simulator1002
+00:21:07 SMS sender rewrite on.
+00:21:07 Bridge up. Ctrl-C to stop.
+00:21:52 connection into phone 2 (6521) -> @modem_simulator1002
+00:21:52 SMS sender 1001 -> 6520 (PDU address rewritten)
+00:21:52   to 6521: REM0AT+REMOTESMS=0001000481560200001CD4F29C0E8A81CCF2771B64ABC960A0301D0483E964315D4D06
+00:21:52 connection into phone 2 (6521) closed
+00:22:22 connection into phone 1 (6520) -> @modem_simulator1001
+00:22:22 SMS sender 1002 -> 6521 (PDU address rewritten)
+00:22:22   to 6520: REM0AT+REMOTESMS=0001000481561200001DD2329C9D07C94066F9BB0DB2D5643150980E82C17432994E2603
+00:22:22 connection into phone 1 (6520) closed

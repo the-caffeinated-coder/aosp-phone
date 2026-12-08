@@ -1,0 +1,3 @@
+23:25:50.521 >> phone 1 dials 6521
+23:25:55.715 >> phone 2 answers
+23:26:05.960 >> phone 2 hangs up

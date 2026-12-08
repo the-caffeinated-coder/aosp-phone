@@ -1,0 +1,39 @@
+phone 6520 Messaging app-ops before:
+     Uid mode: COARSE_LOCATION: ignore
+     WRITE_SMS: allow
+     RECEIVE_WAP_PUSH: ignore
+     READ_CELL_BROADCASTS: ignore
+     READ_SMS: allow; time=+10m1s524ms ago
+     WRITE_SMS: ignore; time=+10m1s509ms ago
+     RECEIVE_SMS: allow; time=+10m1s543ms ago
+phone 6520 Messaging app-ops after:
+     Uid mode: COARSE_LOCATION: ignore
+     WRITE_SMS: allow
+     RECEIVE_WAP_PUSH: ignore
+     READ_CELL_BROADCASTS: ignore
+     READ_SMS: allow; time=+10m1s631ms ago
+     WRITE_SMS: ignore; time=+10m1s616ms ago
+     RECEIVE_SMS: allow; time=+10m1s650ms ago
+     RECEIVE_WAP_PUSH: allow
+     READ_CELL_BROADCASTS: allow
+phone 6521 Messaging app-ops before:
+     Uid mode: COARSE_LOCATION: ignore
+     WRITE_SMS: allow
+     RECEIVE_WAP_PUSH: ignore
+     READ_CELL_BROADCASTS: ignore
+     READ_SMS: allow; time=+5m8s627ms ago
+     WRITE_SMS: ignore; time=+5m8s670ms ago
+     RECEIVE_SMS: allow; time=+5m8s725ms ago
+phone 6521 Messaging app-ops after:
+     Uid mode: COARSE_LOCATION: ignore
+     WRITE_SMS: allow
+     RECEIVE_WAP_PUSH: ignore
+     READ_CELL_BROADCASTS: ignore
+     READ_SMS: allow; time=+5m8s736ms ago
+     WRITE_SMS: ignore; time=+5m8s779ms ago
+     RECEIVE_SMS: allow; time=+5m8s834ms ago
+     RECEIVE_WAP_PUSH: allow
+     READ_CELL_BROADCASTS: allow
+00:32:36.346 >> phone 1 texts 6521: Test 1 from 6520 at 00:32:36
+     subId 1:
+     Result: Parcel(	00000000    '....')
